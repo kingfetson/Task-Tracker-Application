@@ -15,7 +15,7 @@ import AnimatedHabitHeader from './components/AnimatedHabitHeader';
 
 // Lazy load heavy components
 const HeatmapCalendar = lazy(() => import('./components/HeatmapCalendar'));
-const AchievementBadges = lazy(() => import('./components/AchievementBadges'));
+const EnhancedBadges = lazy(() => import('./components/EnhancedBadges'));
 const StatisticsDashboard = lazy(() => import('./components/StatisticsDashboard'));
 
 const AppContent = () => {
@@ -186,7 +186,7 @@ const AppContent = () => {
             )}
             
             {activeTab === 'stats' && <StatisticsDashboard />}
-            {activeTab === 'badges' && <AchievementBadges />}
+            {activeTab === 'badges' && <EnhancedBadges />}
           </Suspense>
         </ErrorBoundary>
       </div>
